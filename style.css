@@ -1,0 +1,110 @@
+/* Reset بسيط */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+/* الخلفية العامة */
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: #333333;
+}
+
+
+/* الكونتينر الرئيسي */
+.container {
+  width: 90%;
+  max-width: 900px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* العنوان الرئيسي */
+h1 {
+  text-align: center;
+  color: #8b5cf6;
+  margin-bottom: 20px;
+}
+
+h3 {
+  margin-top: 20px;
+  color: #333;
+}
+
+
+/* الوصف */
+p {
+  margin-bottom: 5px;
+  color: #666;
+}
+
+
+/* grid ديال الكروت */
+
+
+ارت */
+.card {
+  background: #fafafa;
+  padding: 20px;
+  border-rinput {
+  display: block;
+  margin: 10px 0;
+  padding: 8px;
+  width: 300px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+adius: 14px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* عنوان الكارت */
+.card h2 {
+  color: #ec4899;
+  margin-bottom: 10px;
+  font-size: 18px;
+}
+
+/* input */
+.card input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.card input:focus {
+  border-color: #8b5cf6;
+}
+
+/* checkbox و radio */
+.card input[type="checkbox"],
+.card input[type="radio"] {
+  width: auto;
+}
+
+/* زر submit */
+.card input[type="submit"] {
+  background: #8b5cf6;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.card input[type="submit"]:hover {
+  background: #7c3aed;
+}
